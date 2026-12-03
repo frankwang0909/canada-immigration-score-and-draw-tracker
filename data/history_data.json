@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 16:39:05 UTC",
+  "updated": "2026-12-03 20:56:09 UTC",
   "ee": [
     {
       "date": "2026-11-26",
@@ -2123,6 +2123,36 @@
     }
   ],
   "oinp": [
+    {
+      "date": "2026-12-01",
+      "type": "Ontario Workforce Priority Stream",
+      "cutoff": 89,
+      "invited": 1019
+    },
+    {
+      "date": "2026-12-01",
+      "type": "Ontario Workforce Priority Stream",
+      "cutoff": 83,
+      "invited": 50
+    },
+    {
+      "date": "2026-12-01",
+      "type": "Ontario Workforce Priority Stream",
+      "cutoff": 92,
+      "invited": 96
+    },
+    {
+      "date": "2026-12-01",
+      "type": "Ontario Workforce Priority Stream",
+      "cutoff": 75,
+      "invited": 9
+    },
+    {
+      "date": "2026-12-01",
+      "type": "Ontario Workforce Priority Stream",
+      "cutoff": 97,
+      "invited": 1798
+    },
     {
       "date": "2026-04-30",
       "type": "雇主担保",
