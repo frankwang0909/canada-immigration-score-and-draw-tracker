@@ -867,6 +867,12 @@
   ],
   "ee": [
     {
+      "date": "2026-12-09",
+      "type": "CEC",
+      "cutoff": 550,
+      "invited": 6000
+    },
+    {
       "date": "2026-12-07",
       "type": "PNP",
       "cutoff": 688,
