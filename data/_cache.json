@@ -867,6 +867,12 @@
   ],
   "ee": [
     {
+      "date": "2026-12-14",
+      "type": "Skilled Military Recruits, 202",
+      "cutoff": 367,
+      "invited": 2
+    },
+    {
       "date": "2026-12-09",
       "type": "CEC",
       "cutoff": 550,
