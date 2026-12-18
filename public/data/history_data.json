@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-17 01:44:12 UTC",
+  "updated": "2026-12-18 00:20:27 UTC",
   "ee": [
+    {
+      "date": "2026-12-17",
+      "type": "Researchers with Canadian Work",
+      "cutoff": 518,
+      "invited": 500
+    },
     {
       "date": "2026-12-16",
       "type": "法语",
